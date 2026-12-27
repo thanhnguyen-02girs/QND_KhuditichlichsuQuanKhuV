@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour apprev="21089" appversion="7.1.15" hassounds="0" start="node3">
+  <panorama id="node3">
+    <input height="3021" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="3021">
+      <level height="3021" predecode="0" preload="0" width="3021"/>
+      <level height="1510" predecode="0" preload="0" width="1510"/>
+      <level height="755" predecode="0" preload="0" width="755"/>
+      <level height="377" predecode="1" preload="1" width="377"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="37.8272">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="1" pan="0" tilt="-69.23"/>
+      <max fov="100" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
+    </view>
+    <userdata altitude="230.38" author="" comment="" copyright="" customnodeid="" datetime="6/21/2026 3:51 PM" description="" heading="37.8272" info="" latitude="15.527458" longitude="108.042127" nodeid="node3" source="" tags="Diem_45" title="Khu_di_tich_lich_su_Quan_KhuV"/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot description="" distance="329.064" id="Point01" pan="72.7" skinid="ht_node_UAV" target="-72.1/-55.8/46.5" tilt="0" title="Khu_di_tich_lich_su_Quan_KhuV" url="{node4}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node1">
+    <input height="3021" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="3021">
+      <level height="3021" predecode="0" preload="0" width="3021"/>
+      <level height="1510" predecode="0" preload="0" width="1510"/>
+      <level height="755" predecode="0" preload="0" width="755"/>
+      <level height="377" predecode="1" preload="1" width="377"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="-200.689">
+      <start fov="105.139" pan="-72.615" projection="4" tilt="-35.1852"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="1" pan="0" tilt="-69.23"/>
+      <max fov="100" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
+    </view>
+    <userdata altitude="326.48" author="" comment="" copyright="" customnodeid="" datetime="6/21/2026 3:55 PM" description="" heading="-200.689" info="" latitude="15.529478" longitude="108.039413" nodeid="node1" source="" tags="Menu" title="Bao_tang_khu_Uy_KhuV"/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot description="" distance="112.215" id="Point01" pan="-266.842" skinid="ht_node_UAV" target="45.8/-12.1/100.0" tilt="0" title="Khu_di_tich_lich_su_Quan_KhuV" url="{node4}"/>
+      <hotspot description="" distance="121.4" id="Point02" pan="-71.7392" skinid="ht_node_UAV" target="-16.7/-35.8/100.0" tilt="0" title="Khu_di_tich_lich_su_Quan_KhuV" url="{node2}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node2">
+    <input height="3022" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="3022">
+      <level height="3022" predecode="0" preload="0" width="3022"/>
+      <level height="1511" predecode="0" preload="0" width="1511"/>
+      <level height="755" predecode="0" preload="0" width="755"/>
+      <level height="377" predecode="1" preload="1" width="377"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="-78.2768">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="1" pan="0" tilt="-69.23"/>
+      <max fov="100" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
+    </view>
+    <userdata altitude="198.28" author="" comment="" copyright="" customnodeid="" datetime="6/21/2026 3:48 PM" description="" heading="-78.2768" info="" latitude="15.528789" longitude="108.038534" nodeid="node2" source="" tags="Menu" title="Khu_di_tich_lich_su_Quan_KhuV"/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot description="" distance="121.4" id="Point01" pan="-129.147" skinid="ht_node_UAV" target="$fwd" tilt="0" title="Bao_tang_khu_Uy_KhuV" url="{node1}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node4">
+    <input height="3020" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="3020">
+      <level height="3020" predecode="0" preload="0" width="3020"/>
+      <level height="1510" predecode="0" preload="0" width="1510"/>
+      <level height="755" predecode="0" preload="0" width="755"/>
+      <level height="377" predecode="1" preload="1" width="377"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="-169.611">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="1" pan="0" tilt="-69.23"/>
+      <max fov="100" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
+    </view>
+    <userdata altitude="221.58" author="" comment="" copyright="" customnodeid="" datetime="6/21/2026 3:53 PM" description="" heading="-169.611" info="" latitude="15.529886" longitude="108.040371" nodeid="node4" source="" tags="Diem_45" title="Khu_di_tich_lich_su_Quan_KhuV"/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot description="" distance="329.064" id="Point01" pan="-314.741" skinid="ht_node_UAV" target="-67.9/-35.8/100.0" tilt="0" title="Khu_di_tich_lich_su_Quan_KhuV" url="{node3}"/>
+      <hotspot description="" distance="112.215" id="Point02" pan="-55.7645" skinid="ht_node_UAV" target="-77.4/-35.8/100.0" tilt="0" title="Bao_tang_khu_Uy_KhuV" url="{node1}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+  </panorama>
+  <masternode>
+    <userdata author="" comment="" copyright="" description="" tags="" title="Khu di tích lịch sử Quân Khu V"/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+  <map googlecustomstylecode="" id="Map01" index="0" mapmaxzoom="18" mapprovider="custom" mapstyle="streets" mapurltemplate="http://mt0.google.com/vt/lyrs=s&amp;hl=vi&amp;x={x}&amp;y={y}&amp;z={z}" title="" type="web"/>
+</tour>
